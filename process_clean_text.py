@@ -57,7 +57,7 @@ print("Saved clean text to PROPOSAL_SUBMISSION_CLEAN_TEXT.txt")
 # Also update the markdown artifact
 with open('/Users/kalyan/.gemini/antigravity/brain/4a745499-9949-42ea-8a78-ad09ca61b37d/portal_submission_text.md', 'w') as out:
     out.write("# NESFIC-D-33: Complete Plain-Text Proposal Submission (Clean Form Fields)\n\n")
-    out.write("**Lead Applicant:** Ron Hatibaruah  \n")
+    out.write("**Lead Applicant:** Kalyanjit Hatibaruah  \n")
     out.write("**Target Department:** Directorate of Fisheries, Government of Assam  \n")
     out.write("**Challenge:** North East Seva First Innovation Challenge (NESFIC 2026) • Stream 1  \n")
     out.write("**Budget:** ₹40.0 Lakhs (₹20.0 Lakhs Software Stack Development)  \n")

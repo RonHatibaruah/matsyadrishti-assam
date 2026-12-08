@@ -185,10 +185,10 @@ Solution Readiness for Validation:
     title: "8. Team, manpower & expertise",
     wordCount: "335",
     limit: "500 words",
-    content: `A multidisciplinary team combining software engineering, remote sensing, and inland fisheries biostatistics will execute the project under Lead Applicant Ron Hatibaruah:
+    content: `A multidisciplinary team combining software engineering, remote sensing, and inland fisheries biostatistics will execute the project under Lead Applicant Kalyanjit Hatibaruah:
 
 Core Roles & Expertise:
-1. Lead Applicant & Technical Project Director — Ron Hatibaruah: Lead Full-Stack Architect & Engineering Lead with deep expertise in enterprise distributed systems, offline-first PWA architectures, PostgreSQL/PostGIS spatial databases, and GovTech deployments.
+1. Lead Applicant & Technical Project Director — Kalyanjit Hatibaruah: Lead Full-Stack Architect & Engineering Lead with deep expertise in enterprise distributed systems, offline-first PWA architectures, PostgreSQL/PostGIS spatial databases, and GovTech deployments.
 2. Inland Fisheries Specialist (1 FTE): Ph.D./M.F.Sc. in Fisheries Resource Management or Aquatic Ecology; 10+ years experience with Indian inland capture fisheries, ICAR-CIFRI sampling frameworks, and floodplain wetland dynamics.
 3. Biostatistician & Algorithmic Modeler (1 FTE): M.Stat/Ph.D. in Biostatistics; specialist in multi-stage stratified random sampling, CPUE modeling, Jackknife/Bootstrap variance estimation, and Bayesian inference for sparse catch datasets.
 4. GIS & Remote Sensing Specialist (1 FTE): M.Tech/M.Sc. in Geoinformatics; expert in automated Earth Observation pipelines (Sentinel-2/Copernicus), Google Earth Engine API, hydrological modeling, and PostGIS spatial queries.
@@ -318,7 +318,7 @@ export const ProposalViewer: React.FC = () => {
               </div>
               <div className="inline-flex items-center gap-2 bg-blue-500/20 text-blue-200 text-xs px-3 py-1 rounded-full border border-blue-500/30">
                 <span className="font-semibold">Lead Applicant:</span>
-                <span className="font-bold text-white">Ron Hatibaruah</span>
+                <span className="font-bold text-white">Kalyanjit Hatibaruah</span>
               </div>
             </div>
             <h1 className="text-3xl font-black tracking-tight">

@@ -110,7 +110,7 @@ export const ProofOfWorkDossier: React.FC = () => {
           <div className="text-right text-xs space-y-1 bg-slate-50 p-3 rounded-xl border border-slate-200">
             <p className="font-bold text-slate-900">North East Seva First Innovation Challenge 2026</p>
             <p className="text-slate-600">Track: Fishery Department / Open-Water Biomass</p>
-            <p className="text-blue-900 font-bold">Lead Applicant: <span className="text-blue-700">Ron Hatibaruah</span></p>
+            <p className="text-blue-900 font-bold">Lead Applicant: <span className="text-blue-700">Kalyanjit Hatibaruah</span></p>
             <p className="font-mono text-emerald-700 font-bold">Status: Functional Live Prototype</p>
           </div>
         </div>
@@ -119,7 +119,7 @@ export const ProofOfWorkDossier: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-xs">
           <div className="bg-amber-50/70 p-3.5 rounded-xl border border-amber-200">
             <span className="text-[11px] text-amber-700 font-semibold uppercase block">Lead Applicant</span>
-            <span className="font-bold text-slate-900 block mt-0.5">Ron Hatibaruah</span>
+            <span className="font-bold text-slate-900 block mt-0.5">Kalyanjit Hatibaruah</span>
             <span className="text-[10px] text-amber-800">Lead System Architect</span>
           </div>
 
@@ -571,7 +571,7 @@ export const ProofOfWorkDossier: React.FC = () => {
               Submitted under Stream 1 (Departmental Challenge NESFIC-D-33), Assam Innovation & Startup Foundation
             </p>
             <p className="text-xs text-emerald-400 print:text-emerald-800 mt-1 font-semibold">
-              Lead Applicant: <span className="font-bold text-white print:text-slate-900">Ron Hatibaruah</span> (Lead System Architect & Engineering Lead)
+              Lead Applicant: <span className="font-bold text-white print:text-slate-900">Kalyanjit Hatibaruah</span> (Lead System Architect & Engineering Lead)
             </p>
           </div>
           <div className="text-right text-xs">
@@ -582,7 +582,7 @@ export const ProofOfWorkDossier: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-xs pt-2">
           <div>
             <span className="text-slate-400 block print:text-slate-500">Lead Applicant:</span>
-            <span className="font-bold text-amber-300 print:text-amber-800">Ron Hatibaruah</span>
+            <span className="font-bold text-amber-300 print:text-amber-800">Kalyanjit Hatibaruah</span>
           </div>
           <div>
             <span className="text-slate-400 block print:text-slate-500">Live Application Preview:</span>

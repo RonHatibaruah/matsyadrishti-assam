@@ -220,7 +220,7 @@ const INITIAL_AUDIT_LOGS: AuditLogEntry[] = [
   {
     id: "LOG-9821",
     timestamp: "2026-11-26 15:42:10 IST",
-    actor: "Ron Hatibaruah",
+    actor: "Kalyanjit Hatibaruah",
     role: "Lead System Architect",
     action: "Updated Raising Engine allometric parameters for Labeo rohita (W=0.0125*L^3.02)",
     entityId: "CFG-SPECIES-IMC",
@@ -320,7 +320,7 @@ export const AdminConsole: React.FC = () => {
                 Tier-1 Authority (State & Zonal DFDO)
               </span>
               <span className="bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs px-3 py-1 rounded-full font-mono">
-                Lead Architect: Ron Hatibaruah
+                Lead Architect: Kalyanjit Hatibaruah
               </span>
             </div>
             <h1 className="text-3xl font-black tracking-tight">
